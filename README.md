@@ -1,3 +1,21 @@
+<!-- project-guide -->
+# Drone prototype · Autodesk Fusion
+
+[Browse source](https://github.com/PrShivashish/Ciphers-s-Autodesk-Drone/tree/main) · [Commit history](https://github.com/PrShivashish/Ciphers-s-Autodesk-Drone/commits/main/)
+
+Open the Fusion design in a compatible CAD viewer. Inspect the assembly from above and from the side to review component placement. The deliverable is a design file.
+
+<details>
+<summary><strong>Follow the implementation</strong></summary>
+
+[prototype v3.f3d](./prototype%20v3.f3d)
+
+</details>
+
+<!-- /project-guide -->
+
+---
+
 # Ciphers-s-Autodesk-Drone
 
 DOMAIN: Robotics and Drone
